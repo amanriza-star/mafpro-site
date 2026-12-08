@@ -835,3 +835,4 @@ a:hover .gis{background:#1f8f33;transform:translateY(-1px)}
 .mnav .btn-2gis{font-family:var(--body);font-size:16px;border:0}
 .mnav .btn-2gis+.btn-wa{margin-top:10px}
 body.menu-open .fab{display:none}
+.foot .addr-2gis{flex-wrap:nowrap!important;align-items:center}
