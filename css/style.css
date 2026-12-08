@@ -823,3 +823,15 @@ html,body{overflow-x:hidden}
 .mpin span{position:relative;z-index:1}
 .leaflet-container{font-family:var(--body)}
 @media(max-width:900px){.mapwrap{grid-template-columns:1fr}.map2gis{min-height:320px}.mapcard{padding:22px}}
+
+/* 2GIS links */
+.gis{display:inline-flex;align-items:center;gap:4px;background:#29A93F;color:#fff;font:800 11px/1 var(--body);padding:5px 8px 5px 6px;border-radius:999px;vertical-align:middle;white-space:nowrap;transition:transform .2s,background .2s}
+.gis svg{width:13px;height:13px}
+a:hover .gis{background:#1f8f33;transform:translateY(-1px)}
+.foot .addr-2gis{display:flex!important;flex-wrap:wrap;align-items:center;gap:8px}
+.contacts-list .gis{margin-left:6px}
+.btn-2gis{background:#29A93F;color:#fff;margin-top:24px}
+.btn-2gis svg{width:20px;height:20px}
+.mnav .btn-2gis{font-family:var(--body);font-size:16px;border:0}
+.mnav .btn-2gis+.btn-wa{margin-top:10px}
+body.menu-open .fab{display:none}
