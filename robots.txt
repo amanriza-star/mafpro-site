@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://mafpro.kz/sitemap.xml
+# auto-deploy check 2026-12-08T11:33Z
